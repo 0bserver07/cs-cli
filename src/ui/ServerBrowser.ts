@@ -336,10 +336,7 @@ export class ServerBrowser {
         this.cycleRight();
         return { action: 'none' };
       case 'enter':
-        if (this.state.createRoomField === 0) {
-          // Room name field - could trigger text input
-          return { action: 'none' };
-        }
+        // Create room from any field
         return { action: 'create', config: this.state.createRoomConfig };
       default:
         return { action: 'none' };
